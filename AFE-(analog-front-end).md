@@ -12,9 +12,12 @@ Multichannel simultaneous ADC contenders comes from TI, Analog and Maxim:
 
 Ch | Res. | Inputs | Name | Sampling rate | Interface | Price 
 -- | -- | -- | -- | -- | -- | -- 
+8 | 24 | Differential/Single-Ended | AD7779ACPZ | 16K | SPI | [€8.82](https://hr.mouser.com/ProductDetail/Analog-Devices/AD7779ACPZ?qs=sGAEpiMZZMvTvDTV69d2QoIMHehgkbmswLCUTk0UP3g%3D)
+8 | 24 | Differential/Pseudo-Differential | ADS131E08SPAG | 64K | SPI | [€10.53](https://hr.mouser.com/ProductDetail/Texas-Instruments/ADS131E08SPAG?qs=sGAEpiMZZMvTvDTV69d2QtlLQbhuLCKBweLChbvfNtc%3D)
 8 | 14 | Single-ended | MAX11048ECB+ | 250K | Parallel | [€10.88](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11056ECB%2b?qs=sGAEpiMZZMvTvDTV69d2QuOXfZQt%252BewshVj%252BOMKIEuk%3D)
 8 | 16 | Differential/Pseudo-Differential | AD7761BSTZ | 256K | Parallel | [€11.11](https://hr.mouser.com/ProductDetail/Analog-Devices/AD7761BSTZ?qs=sGAEpiMZZMvTvDTV69d2Qpz%2FMr%252B2QZKwamP1lB6BQY4%3D)
 8 | 16 | Single-ended | MAX11046BETN+ | 250K | Parallel | [€11.99](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11046BETN%2b?qs=sGAEpiMZZMvTvDTV69d2Qn2hPI3WDV%252BxN6xcAtIr5jk%3D)
+8 | 16 | Single-Ended | ADS1178IPAPT | 52K | SPI | [€12.79](https://hr.mouser.com/ProductDetail/Texas-Instruments/ADS1178IPAPT?qs=sGAEpiMZZMvTvDTV69d2QoXhDiyqwrr10ReHdOe3F1I%3D)
 6 | 16 | Single-ended | MAX11048ECB+  | 250K | Parallel | [€13.19](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11048ECB%2b?qs=sGAEpiMZZMvTvDTV69d2Qgv1pUYYbySiOC86zhoQx8I%3D)
 8 | 16 | Single-ended | MAX11049ECB+ | 250K | Parallel | [€16.12](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11049ECB%2b?qs=sGAEpiMZZMvTvDTV69d2Qgv1pUYYbySiqjXbGjtb47Y%3D)
 
