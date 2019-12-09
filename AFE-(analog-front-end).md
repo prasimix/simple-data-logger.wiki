@@ -1,1 +1,1 @@
-Add here ideas and suggestions about AFE section.
+Add here ideas and suggestions about AFE section. Multiple AFEs are proposed to address various functionality and each of them represents separate piggyback that is pluggable on the main PCB (where is DBE and power section located).
