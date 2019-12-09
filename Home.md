@@ -16,5 +16,12 @@ Separation of AFE and DBE (digital back-end) will make possible isolation in-bet
 
 Module front panel has limited area to mount connectors. If AFE piggyback modules are used that offer possibility to mount connectors on two level. Another possibility is to use 2-level connectors with 3.5 mm (check WE-online offering).
 
+Additionally some piggyback modules can bring functionality that goes beyond data logging. For example:
+* 2-, 4- or 8-ch analog outputs
+* high precision current source and/or voltage reference
+* switch matrix (e.g. 4 x 4, 4 x 8)
+* 4 or 8 power relays or solid state switches
+* 8 or 16 signal relays (if it makes sense at all)
+
 
 
