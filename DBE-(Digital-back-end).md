@@ -1,1 +1,1 @@
-Add here ideas and suggestions about DBE section.
+Add here ideas and suggestions about DBE section. Power conversion section is also discussed here. In fact all circuits located on the module's main PCB (that is inserted in to DIB connector) should be listed here.
