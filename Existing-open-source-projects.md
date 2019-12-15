@@ -11,3 +11,7 @@ List of existing open source projects that contains solutions and circuits that 
 ### Data logger
 
 * [OpenLogger](https://store.digilentinc.com/openlogger-high-resolution-portable-data-logger/)
+
+### Current auto-ranger
+
+* [mikroAmpMeter](https://github.com/yu3ma/mikroAmpMeter)
