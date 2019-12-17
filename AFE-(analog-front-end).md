@@ -21,6 +21,10 @@ Ch | Res. | Inputs | Name | Sampling rate | Interface | Price
 6 | 16 | Single-ended | MAX11048ECB+  | 250K | Parallel | [€13.19](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11048ECB%2b?qs=sGAEpiMZZMvTvDTV69d2Qgv1pUYYbySiOC86zhoQx8I%3D)
 8 | 16 | Single-ended | MAX11049ECB+ | 250K | Parallel | [€16.12](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11049ECB%2b?qs=sGAEpiMZZMvTvDTV69d2Qgv1pUYYbySiqjXbGjtb47Y%3D)
 
+Ch | Res. | Inputs | Name | Sampling rate | Interface | Price 
+-- | -- | -- | -- | -- | -- | -- 
+1 | 24 | Differential/Single-Ended | MAX11200EEE+ | 480 | SPI | [€2.81](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11200EEE%2b?qs=sGAEpiMZZMvTvDTV69d2QoFZUXoSN7HGlTg%2FofykXV8%3D)
+1 | 24 | Differential/Single-Ended | MAX11210EEE+ | 480 | SPI | [€3.02](https://hr.mouser.com/ProductDetail/Maxim-Integrated/MAX11210EEE%2b?qs=sGAEpiMZZMvTvDTV69d2QoFZUXoSN7HGSC7pW7Myads%3D)
 
 ### DAC
 
